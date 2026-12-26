@@ -1,0 +1,12 @@
+@import "tailwindcss";
+/* Design tokens */
+@theme {
+  --color-ink:#101820; --color-panel:#17222d; --color-line:#2b3947;
+  --color-paper:#ece9e2; --color-muted:#a3adb8; --color-gold:#c2a66b; --color-alert:#b3262e;
+  --font-sans:"Hind Siliguri",system-ui,sans-serif;
+  --font-display:"Noto Serif Bengali",Georgia,serif;
+}
+body{background:var(--color-ink);color:var(--color-paper);line-height:1.65}
+:focus-visible{outline:2px solid var(--color-gold);outline-offset:3px}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
